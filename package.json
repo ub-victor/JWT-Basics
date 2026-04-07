@@ -15,7 +15,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon app.js"
+    "dev": "node init && nodemon app.js"
   },
   "dependencies": {
     "dotenv": "^17.2.3",
